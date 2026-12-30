@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #003FE0;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D6E6FF;
+  --color-on-primary-container: #00184D;
+  --color-secondary: #1E4B9E;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #CFE0FF;
+  --color-on-secondary-container: #001A4D;
+  --color-surface: #E2E5E9;
+  --color-on-surface: #12151A;
+  --color-on-surface-variant: #3D444E;
+  --color-surface-band: #D4D8DD;
+  --color-on-surface-band: #12151A;
+  --color-surface-card: #ECEEF1;
+  --color-on-surface-card: #12151A;
+  --color-surface-container-low: #E5E8EC;
+  --color-surface-container: #CDD2D8;
+  --color-outline: #2B509E;
+  --color-outline-variant: #B4BBC3;
+  --color-success: #003FE0;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #CFE2FF;
+  --color-on-success-container: #00184D;
+  --color-warning: #8A5300;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C2;
+  --color-on-warning-container: #2C1900;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "EB Garamond", Georgia, serif;
+  --font-headline: "EB Garamond", Georgia, serif;
+  --font-title: "Commissioner", system-ui, sans-serif;
+  --font-body: "Commissioner", system-ui, sans-serif;
+  --font-label: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 3.375rem;
+  --text-display-lg--letter-spacing: -0.03em;
+  --text-display-lg--font-weight: 500;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.015em;
+  --text-display-lg-mobile--font-weight: 500;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 500;
+
+  --text-headline-lg-mobile: 1.75rem;
+  --text-headline-lg-mobile--line-height: 2.125rem;
+  --text-headline-lg-mobile--letter-spacing: -0.012em;
+  --text-headline-lg-mobile--font-weight: 500;
+
+  --text-headline-md: 1.625rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--letter-spacing: 0em;
+  --text-headline-md--font-weight: 500;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--letter-spacing: 0em;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0em;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.8125rem;
+  --text-label-lg--line-height: 1.125rem;
+  --text-label-lg--letter-spacing: 0.03em;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.04em;
+  --text-label-md--font-weight: 400;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.05em;
+  --text-label-sm--font-weight: 400;
+
+  --transition-duration-state-change: 100ms;
+  --transition-duration-surface-enter: 220ms;
+  --transition-duration-surface-exit: 150ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.vertical-spine-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Crisp custom checkbox styling matching Stitch cobalt archival ledger */
+input[type="checkbox"].ledger-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #2B509E;
+  background-color: #ECEEF1;
+  border-radius: 0px;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 100ms ease-out, border-color 100ms ease-out;
+}
+
+input[type="checkbox"].ledger-checkbox:hover {
+  background-color: #D6E6FF;
+}
+
+input[type="checkbox"].ledger-checkbox:checked {
+  background-color: #003FE0;
+  border-color: #003FE0;
+}
+
+input[type="checkbox"].ledger-checkbox:checked::before {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  transform: rotate(-45deg) translate(0.5px, -0.5px);
+}
+
+input[type="checkbox"].ledger-checkbox:focus-visible {
+  outline: 2px solid #003FE0;
+  outline-offset: 2px;
+}
+
+/* Clean custom scrollbar for horizontal mobile filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

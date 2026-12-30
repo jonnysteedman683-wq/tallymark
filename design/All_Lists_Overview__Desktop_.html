@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tallymark — All Lists Overview (Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25eef0cc6d106cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003FE0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E6FF',
+        'on-primary-container': '#00184D',
+        'secondary': '#1E4B9E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE0FF',
+        'on-secondary-container': '#001A4D',
+        'surface': '#E2E5E9',
+        'on-surface': '#12151A',
+        'on-surface-variant': '#3D444E',
+        'surface-band': '#D4D8DD',
+        'on-surface-band': '#12151A',
+        'surface-card': '#ECEEF1',
+        'on-surface-card': '#12151A',
+        'surface-container-low': '#E5E8EC',
+        'surface-container': '#CDD2D8',
+        'outline': '#2B509E',
+        'outline-variant': '#B4BBC3',
+        'success': '#003FE0',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFE2FF',
+        'on-success-container': '#00184D',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#2C1900',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .vertical-spine-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Spine Rail -->
+    <aside class="w-16 shrink-0 border-r border-outline bg-surface flex flex-col items-center justify-between py-gutter-lg min-h-screen">
+      <div class="flex flex-col items-center gap-gutter-lg">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open ledger menu" id="menu-toggle-btn" class="inline-flex items-center justify-center w-10 h-10 bg-surface-card text-primary border border-outline rounded-full hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest vertical-spine-text" data-design-text-token="label-sm">
+          TALLYMARK LEDGER — VOL. 04
+        </span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase vertical-spine-text tabular-nums" data-design-text-token="label-sm">
+          [DEC 2026]
+        </span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column with Inset Right Perimeter Rail -->
+    <div class="flex-1 flex flex-col min-w-0 pr-gutter-lg">
+      <div class="flex-1 flex flex-col border-r border-outline min-h-screen">
+
+        <!-- Top Navigation Header -->
+        <header class="bg-surface border-b border-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Tallymark</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEBT TICK LIST]</span>
+            </div>
+            <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md border-l border-outline-variant pl-gutter-lg">
+              <a href="#all-lists" class="font-label text-label-lg text-primary uppercase border-b-2 border-primary pb-gutter-xs" data-design-text-token="label-lg">All Lists</a>
+              <a href="#settled-archive" id="nav-settled-link" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Settled</a>
+            </nav>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="open-new-list-btn" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary rounded-sm hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">New Debt List</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Upper Band: Rule-Bounded Summary Lockup & Tilted Notched Ticket-Stub Badge -->
+        <section class="bg-surface px-gutter-xl pt-gutter-xl pb-gutter-lg border-b border-outline">
+          <div class="border-t-2 border-b-2 border-outline py-gutter-lg px-gutter-lg bg-surface-card relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-lg">
+
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">[ALL LISTS OVERVIEW — PAYOFF MOMENTUM]</span>
+              <h1 class="font-display text-display-lg text-primary text-balance" data-design-text-token="display-lg">
+                $1,120.50 net remaining
+              </h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                You owe <strong class="font-semibold text-on-surface tabular-nums">$1,884.00</strong> across 2 lists and are owed <strong class="font-semibold text-success tabular-nums">$763.50</strong> across 2 lists.
+              </p>
+            </div>
+
+            <!-- Right Metric Strip + Tilted Notched Ticket-Stub Badge -->
+            <div class="flex items-center gap-gutter-xl">
+              <div class="grid grid-cols-2 gap-gutter-lg border-l border-outline-variant pl-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ACTIVE LISTS]</span>
+                  <span id="active-lists-count" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">04</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ITEMS TICKED]</span>
+                  <span id="items-ticked-count" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">10/17</span>
+                </div>
+              </div>
+
+              <!-- Tilted Notched Ticket-Stub Badge -->
+              <div class="relative bg-primary text-on-primary border border-primary px-gutter-md py-gutter-sm -rotate-3 flex items-center gap-gutter-sm shrink-0 select-none" aria-label="59 percent cleared">
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-r border-primary -ml-4 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col pr-gutter-sm border-r border-dashed border-primary-container">
+                  <span class="font-label text-label-sm uppercase text-primary-container tabular-nums" data-design-text-token="label-sm">NO. 042</span>
+                  <span id="cleared-pct-badge" class="font-label text-label-lg uppercase tabular-nums" data-design-text-token="label-lg">59% CLEARED</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-primary-container" aria-hidden="true">verified</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-l border-primary -mr-4 shrink-0" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Graphs & Progress Bars Strip -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg mt-gutter-lg">
+            <!-- Overall Payoff & Balance Split Progress Bars -->
+            <div class="lg:col-span-5 bg-surface-card border border-outline p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[OVERALL PAYOFF PROGRESS]</span>
+                  <span class="font-label text-label-md text-primary uppercase tabular-nums" data-design-text-token="label-md">59% · 10/17 TICKED</span>
+                </div>
+                <div class="w-full h-3 bg-surface-container border border-outline-variant rounded-full overflow-hidden" role="progressbar" aria-valuenow="59" aria-valuemin="0" aria-valuemax="100" aria-label="Overall payoff progress">
+                  <div class="h-full bg-primary rounded-full" style="width: 59%;"></div>
+                </div>
+                <div class="flex items-center justify-between font-label text-label-sm text-on-surface-variant tabular-nums">
+                  <span data-design-text-token="label-sm">0%</span>
+                  <span data-design-text-token="label-sm">25%</span>
+                  <span data-design-text-token="label-sm">50%</span>
+                  <span data-design-text-token="label-sm">75%</span>
+                  <span data-design-text-token="label-sm">100%</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEBT VS. OWED RATIO]</span>
+                  <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">71% / 29%</span>
+                </div>
+                <div class="w-full h-3 bg-surface-container border border-outline-variant rounded-full overflow-hidden flex">
+                  <div class="h-full bg-warning" style="width: 71%;" title="I Owe: $1,884.00 (71%)"></div>
+                  <div class="h-full bg-primary" style="width: 29%;" title="Owed to Me: $763.50 (29%)"></div>
+                </div>
+                <div class="flex items-center justify-between font-label text-label-sm tabular-nums">
+                  <span class="inline-flex items-center gap-gutter-xs text-warning">
+                    <span class="w-2 h-2 bg-warning inline-block" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm">I OWE $1,884.00</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs text-primary">
+                    <span class="w-2 h-2 bg-primary inline-block" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm">OWED $763.50</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Monthly Payoff Momentum & List Distribution Graph -->
+            <div class="lg:col-span-7 bg-surface-card border border-outline p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[MONTHLY PAYOFF MOMENTUM — 2026]</span>
+                <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">+$840.00 CLEARED IN APR</span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+                <!-- SVG Bar + Trend Line Chart -->
+                <div class="md:col-span-7">
+                  <svg viewBox="0 0 320 112" class="w-full h-28 overflow-visible" role="img" aria-label="Monthly payoff momentum from January to April 2026">
+                    <!-- Baseline grid -->
+                    <line x1="0" y1="88" x2="320" y2="88" class="text-outline-variant" stroke="currentColor" stroke-width="1"></line>
+                    <line x1="0" y1="48" x2="320" y2="48" class="text-outline-variant" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"></line>
+                    <line x1="0" y1="12" x2="320" y2="12" class="text-outline-variant" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"></line>
+
+                    <!-- Bars: JAN ($320), FEB ($480), MAR ($610), APR ($840) -->
+                    <rect x="20" y="60" width="36" height="28" class="text-surface-container" fill="currentColor"></rect>
+                    <rect x="96" y="46" width="36" height="42" class="text-secondary-container" fill="currentColor"></rect>
+                    <rect x="172" y="34" width="36" height="54" class="text-secondary" fill="currentColor"></rect>
+                    <rect x="248" y="14" width="36" height="74" class="text-primary" fill="currentColor"></rect>
+
+                    <!-- Trend polyline -->
+                    <polyline points="38,60 114,46 190,34 266,14" fill="none" class="text-primary" stroke="currentColor" stroke-width="2"></polyline>
+                    <circle cx="38" cy="60" r="3" class="text-primary" fill="currentColor"></circle>
+                    <circle cx="114" cy="46" r="3" class="text-primary" fill="currentColor"></circle>
+                    <circle cx="190" cy="34" r="3" class="text-primary" fill="currentColor"></circle>
+                    <circle cx="266" cy="14" r="4" class="text-primary" fill="currentColor"></circle>
+
+                    <!-- Labels -->
+                    <text x="38" y="104" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">JAN</text>
+                    <text x="114" y="104" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">FEB</text>
+                    <text x="190" y="104" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">MAR</text>
+                    <text x="266" y="104" text-anchor="middle" class="font-label text-label-sm text-primary" fill="currentColor">APR</text>
+                  </svg>
+                </div>
+
+                <!-- Compact List Progress Breakdown -->
+                <div class="md:col-span-5 flex flex-col gap-gutter-xs border-l border-outline-variant pl-gutter-md">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Credit &amp; Loans</span>
+                    <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">60%</span>
+                  </div>
+                  <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+                    <div class="h-full bg-primary" style="width: 60%;"></div>
+                  </div>
+
+                  <div class="flex items-center justify-between gap-gutter-xs mt-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Friday Dinner</span>
+                    <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">75%</span>
+                  </div>
+                  <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+                    <div class="h-full bg-primary" style="width: 75%;"></div>
+                  </div>
+
+                  <div class="flex items-center justify-between gap-gutter-xs mt-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Owed to Me</span>
+                    <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">50%</span>
+                  </div>
+                  <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+                    <div class="h-full bg-primary" style="width: 50%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hanging Tabs + Sort Controls -->
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md mt-gutter-lg">
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Filter debt lists" class="flex flex-wrap items-center">
+                <button role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0" class="filter-tab px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-outline rounded-sm transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">All Lists (5)</span>
+                </button>
+                <button role="tab" id="tab-owe" data-filter="owe" aria-selected="false" tabindex="-1" class="filter-tab px-gutter-lg py-gutter-sm bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">I Owe (2)</span>
+                </button>
+                <button role="tab" id="tab-owed" data-filter="owed" aria-selected="false" tabindex="-1" class="filter-tab px-gutter-lg py-gutter-sm bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Owed to Me (2)</span>
+                </button>
+                <button role="tab" id="tab-settled" data-filter="settled" aria-selected="false" tabindex="-1" class="filter-tab px-gutter-lg py-gutter-sm bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Settled (1)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Sort Priority Control -->
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[SORT PRIORITY]</span>
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" id="sort-toggle-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-surface-card text-primary border border-outline rounded-sm hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_vert</span>
+                <span id="sort-label" class="font-label text-label-md uppercase" data-design-text-token="label-md">Due Date</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lower Band: Warm Cream Ledger Sheet with Compact Ledger Rows -->
+        <main class="flex-1 bg-surface-band px-gutter-xl py-gutter-xl">
+          <div id="ledger-list-container" class="flex flex-col gap-gutter-md">
+
+            <!-- Ledger Row 1: Credit & Loans (I Owe) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-list-id="credit-loans" data-direction="owe" data-due-order="2" data-balance="1840" class="debt-list-card bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="grid grid-cols-12 items-center gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+                <div class="col-span-5 flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">I OWE</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Credit &amp; Loans</h2>
+                </div>
+                <div class="col-span-3 flex items-center gap-gutter-sm">
+                  <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                    <div class="list-progress-bar h-full bg-primary" style="width: 60%;"></div>
+                  </div>
+                  <span class="list-tick-count font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">60% [3/5]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[DUE APR 15]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="list-balance font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$1,840.00</span>
+                </div>
+              </header>
+
+              <!-- Tickable Items Preview -->
+              <fieldset data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <legend class="sr-only">Credit &amp; Loans items</legend>
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="420">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Chase Sapphire Min</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$420.00</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="1420">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Auto Refinance Note</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$1,420.00</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" checked class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="310">
+                    <span class="item-label font-body text-body-md text-on-surface-variant line-through" data-design-text-token="body-md">Student Loan Tranche</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$310.00</span>
+                </label>
+              </fieldset>
+
+              <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Next payment prioritized: Chase Sapphire Min ($420.00)</span>
+                <button type="button" class="settle-list-btn font-label text-label-lg text-primary uppercase hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg">Mark Settled</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Ledger Row 2: Friday Dinner Group (Owed to Me) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-list-id="friday-dinner" data-direction="owed" data-due-order="1" data-balance="148.50" class="debt-list-card bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="grid grid-cols-12 items-center gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+                <div class="col-span-5 flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">OWED TO ME</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Friday Dinner Group</h2>
+                </div>
+                <div class="col-span-3 flex items-center gap-gutter-sm">
+                  <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                    <div class="list-progress-bar h-full bg-success" style="width: 75%;"></div>
+                  </div>
+                  <span class="list-tick-count font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">75% [3/4]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[DUE APR 12]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="list-balance font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$148.50</span>
+                </div>
+              </header>
+
+              <fieldset data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <legend class="sr-only">Friday Dinner Group items</legend>
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="148.50">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Liam — Osteria Share</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$148.50</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" checked class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="49.50">
+                    <span class="item-label font-body text-body-md text-on-surface-variant line-through" data-design-text-token="body-md">Priya — Wine Split</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$49.50</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" checked class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="49.50">
+                    <span class="item-label font-body text-body-md text-on-surface-variant line-through" data-design-text-token="body-md">Noah — Dessert &amp; Tip</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$49.50</span>
+                </label>
+              </fieldset>
+
+              <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">3 of 4 friends settled — awaiting Liam</span>
+                <button type="button" class="settle-list-btn font-label text-label-lg text-primary uppercase hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg">Mark Settled</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Ledger Row 3: Owed to Me (Personal IOUs) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-list-id="owed-to-me" data-direction="owed" data-due-order="3" data-balance="615" class="debt-list-card bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="grid grid-cols-12 items-center gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+                <div class="col-span-5 flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">OWED TO ME</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Owed to Me</h2>
+                </div>
+                <div class="col-span-3 flex items-center gap-gutter-sm">
+                  <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                    <div class="list-progress-bar h-full bg-success" style="width: 50%;"></div>
+                  </div>
+                  <span class="list-tick-count font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">50% [2/4]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[DUE APR 20]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="list-balance font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$615.00</span>
+                </div>
+              </header>
+
+              <fieldset data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <legend class="sr-only">Owed to Me items</legend>
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="340">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Devon — Tahoe Cabin</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$340.00</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="275">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Sam — Studio Gear</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$275.00</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" checked class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="85">
+                    <span class="item-label font-body text-body-md text-on-surface-variant line-through" data-design-text-token="body-md">Maya — Concert Ticket</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$85.00</span>
+                </label>
+              </fieldset>
+
+              <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">2 reimbursements pending from Devon and Sam</span>
+                <button type="button" class="settle-list-btn font-label text-label-lg text-primary uppercase hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg">Mark Settled</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Ledger Row 4: Shared Subscriptions (I Owe) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-list-id="shared-subs" data-direction="owe" data-due-order="4" data-balance="44" class="debt-list-card bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="grid grid-cols-12 items-center gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+                <div class="col-span-5 flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">I OWE</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Shared Subscriptions</h2>
+                </div>
+                <div class="col-span-3 flex items-center gap-gutter-sm">
+                  <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                    <div class="list-progress-bar h-full bg-primary" style="width: 50%;"></div>
+                  </div>
+                  <span class="list-tick-count font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">50% [2/4]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[MONTHLY]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="list-balance font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$44.00</span>
+                </div>
+              </header>
+
+              <fieldset data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <legend class="sr-only">Shared Subscriptions items</legend>
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="32">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Fiber Internet Half</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$32.00</span>
+                </label>
+
+                <label class="inline-flex items-center justify-between gap-gutter-sm p-gutter-sm border border-outline-variant bg-surface hover:bg-surface-container-low cursor-pointer">
+                  <span class="inline-flex items-center gap-gutter-sm">
+                    <input type="checkbox" class="debt-item-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0" data-amount="12">
+                    <span class="item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Family Cloud Storage</span>
+                  </span>
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$12.00</span>
+                </label>
+              </fieldset>
+
+              <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Recurring household splits due end of month</span>
+                <button type="button" class="settle-list-btn font-label text-label-lg text-primary uppercase hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg">Mark Settled</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Ledger Row 5: Dental Payment Plan (Settled) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-list-id="dental-plan" data-direction="settled" data-due-order="5" data-balance="0" class="debt-list-card bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm rounded-sm">
+              <header class="grid grid-cols-12 items-center gap-gutter-md">
+                <div class="col-span-5 flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">SETTLED</span>
+                  <h2 class="font-title text-title-lg text-on-surface line-through" data-design-text-token="title-lg">Dental Payment Plan</h2>
+                </div>
+                <div class="col-span-3 flex items-center gap-gutter-sm">
+                  <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                    <div class="list-progress-bar h-full bg-success" style="width: 100%;"></div>
+                  </div>
+                  <span class="list-tick-count font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">100% [4/4]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-label text-label-sm text-on-surface uppercase tabular-nums" data-design-text-token="label-sm">[MAR 28]</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="list-balance font-headline text-headline-md text-on-surface-variant tabular-nums" data-design-text-token="headline-md">$0.00</span>
+                </div>
+              </header>
+            </article>
+
+          </div>
+        </main>
+
+        <!-- Minimal Footer -->
+        <footer class="bg-surface border-t border-outline px-gutter-xl py-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">TALLYMARK PERSONAL LEDGER — ALL BALANCES IN USD</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[LAST SYNCED TODAY]</span>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- New Debt List Modal -->
+  <div id="new-list-modal" hidden class="fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-lg">
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-title" class="bg-surface-card border-2 border-outline w-full max-w-md p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <h2 id="modal-title" class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">New Debt List</h2>
+        <button type="button" id="close-modal-btn" aria-label="Close modal" class="inline-flex items-center justify-center w-8 h-8 text-primary hover:bg-surface-container-low border border-outline-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="new-list-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">List Title</span>
+          <input type="text" id="new-list-title" required placeholder="e.g. Spring Roadtrip Split" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Direction</span>
+            <select id="new-list-direction" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+              <option value="owe">I Owe</option>
+              <option value="owed">Owed to Me</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Initial Amount ($)</span>
+            <input type="number" id="new-list-amount" required min="1" step="0.01" placeholder="120.00" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:ring-primary focus:border-primary">
+          </label>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <button type="button" id="cancel-modal-btn" class="px-gutter-lg py-gutter-sm bg-surface-card text-primary border border-outline font-label text-label-lg uppercase">Cancel</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary font-label text-label-lg uppercase">Create List</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.filter-tab');
+      const container = document.getElementById('ledger-list-container');
+      const sortBtn = document.getElementById('sort-toggle-btn');
+      const sortLabel = document.getElementById('sort-label');
+      let currentFilter = 'all';
+      let sortBy = 'due';
+
+      function applyFilterAndSort() {
+        const cards = Array.from(container.querySelectorAll('.debt-list-card'));
+        cards.sort((a, b) => {
+          if (sortBy === 'due') {
+            return Number(a.dataset.dueOrder) - Number(b.dataset.dueOrder);
+          }
+          return Number(b.dataset.balance) - Number(a.dataset.balance);
+        });
+        cards.forEach((card) => {
+          container.appendChild(card);
+          const dir = card.dataset.direction;
+          const show = currentFilter === 'all' || dir === currentFilter;
+          card.hidden = !show;
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          currentFilter = tab.dataset.filter;
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.setAttribute('tabindex', active ? '0' : '-1');
+            t.classList.toggle('bg-primary', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('bg-surface-card', !active);
+            t.classList.toggle('text-on-surface-variant', !active);
+          });
+          applyFilterAndSort();
+        });
+      });
+
+      sortBtn.addEventListener('click', () => {
+        sortBy = sortBy === 'due' ? 'balance' : 'due';
+        sortLabel.textContent = sortBy === 'due' ? 'Due Date' : 'Balance';
+        applyFilterAndSort();
+      });
+
+      container.addEventListener('change', (e) => {
+        if (!e.target.classList.contains('debt-item-cb')) return;
+        const cb = e.target;
+        const label = cb.closest('label').querySelector('.item-label');
+        if (cb.checked) {
+          label.classList.add('line-through', 'text-on-surface-variant');
+          label.classList.remove('text-on-surface');
+        } else {
+          label.classList.remove('line-through', 'text-on-surface-variant');
+          label.classList.add('text-on-surface');
+        }
+      });
+
+      container.addEventListener('click', (e) => {
+        const btn = e.target.closest('.settle-list-btn');
+        if (!btn) return;
+        const card = btn.closest('.debt-list-card');
+        card.dataset.direction = 'settled';
+        card.dataset.balance = '0';
+        card.classList.add('opacity-80');
+        const bal = card.querySelector('.list-balance');
+        if (bal) bal.textContent = '$0.00';
+        const bar = card.querySelector('.list-progress-bar');
+        if (bar) bar.style.width = '100%';
+        btn.querySelector('span').textContent = 'Settled ✓';
+        btn.disabled = true;
+      });
+
+      const modal = document.getElementById('new-list-modal');
+      const openBtn = document.getElementById('open-new-list-btn');
+      const closeBtn = document.getElementById('close-modal-btn');
+      const cancelBtn = document.getElementById('cancel-modal-btn');
+      const form = document.getElementById('new-list-form');
+
+      function closeModal() { modal.hidden = true; }
+      openBtn.addEventListener('click', () => { modal.hidden = false; });
+      closeBtn.addEventListener('click', closeModal);
+      cancelBtn.addEventListener('click', closeModal);
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('new-list-title').value.trim();
+        const dir = document.getElementById('new-list-direction').value;
+        const amt = parseFloat(document.getElementById('new-list-amount').value || '0').toFixed(2);
+        if (!title) return;
+        const badgeCls = dir === 'owe' ? 'bg-warning-container text-on-warning-container' : 'bg-success-container text-on-success-container';
+        const badgeTxt = dir === 'owe' ? 'I OWE' : 'OWED TO ME';
+        const prefix = dir === 'owe' ? '$' : '+$';
+        const article = document.createElement('article');
+        article.className = 'debt-list-card bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm';
+        article.dataset.direction = dir;
+        article.dataset.dueOrder = '0';
+        article.dataset.balance = amt;
+        article.innerHTML = `
+          <header class="grid grid-cols-12 items-center gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+            <div class="col-span-5 flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm px-gutter-sm py-gutter-xs ${badgeCls} uppercase">${badgeTxt}</span>
+              <h2 class="font-title text-title-lg text-primary">${title}</h2>
+            </div>
+            <div class="col-span-3 flex items-center gap-gutter-sm">
+              <div class="flex-1 h-2 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                <div class="list-progress-bar h-full bg-primary" style="width: 0%;"></div>
+              </div>
+              <span class="list-tick-count font-label text-label-md text-on-surface-variant uppercase tabular-nums">[0/1]</span>
+            </div>
+            <div class="col-span-2 text-right">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums">[NEW]</span>
+            </div>
+            <div class="col-span-2 text-right">
+              <span class="list-balance font-headline text-headline-md text-primary tabular-nums">${prefix}${amt}</span>
+            </div>
+          </header>
+          <footer class="flex items-center justify-between pt-gutter-xs">
+            <span class="font-body text-body-md text-on-surface-variant">Added just now</span>
+            <button type="button" class="settle-list-btn font-label text-label-lg text-primary uppercase hover:underline"><span>Mark Settled</span></button>
+          </footer>
+        `;
+        container.prepend(article);
+        form.reset();
+        closeModal();
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tallymark — All Lists Overview (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25eef0cc6d106cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003FE0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E6FF',
+        'on-primary-container': '#00184D',
+        'secondary': '#1E4B9E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE0FF',
+        'on-secondary-container': '#001A4D',
+        'surface': '#E2E5E9',
+        'on-surface': '#12151A',
+        'on-surface-variant': '#3D444E',
+        'surface-band': '#D4D8DD',
+        'on-surface-band': '#12151A',
+        'surface-card': '#ECEEF1',
+        'on-surface-card': '#12151A',
+        'surface-container-low': '#E5E8EC',
+        'surface-container': '#CDD2D8',
+        'outline': '#2B509E',
+        'outline-variant': '#B4BBC3',
+        'success': '#003FE0',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFE2FF',
+        'on-success-container': '#00184D',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#2C1900',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface px-gutter-sm">
+    <div class="flex-1 flex flex-col border-l border-r border-outline min-h-screen">
+
+      <!-- Slim Mobile Top Bar (collapsed from left spine) -->
+      <header class="bg-surface border-b border-outline px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Tallymark</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[LEDGER]</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" id="mobile-new-list-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs bg-primary text-on-primary border border-primary rounded-sm hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-md uppercase" data-design-text-token="label-md">New</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open ledger menu" class="inline-flex items-center justify-center w-9 h-9 bg-surface-card text-primary border border-outline rounded-full hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Upper Band: Rule-Bounded Summary Lockup & Ticket-Stub Badge -->
+      <section class="bg-surface px-gutter-md pt-gutter-md pb-gutter-md border-b border-outline">
+        <div class="border-t-2 border-b-2 border-outline py-gutter-md px-gutter-md bg-surface-card flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ALL LISTS OVERVIEW]</span>
+            <!-- Tilted Notched Ticket-Stub Badge -->
+            <div class="bg-primary text-on-primary border border-primary px-gutter-sm py-gutter-xs -rotate-2 flex items-center gap-gutter-xs shrink-0 select-none" aria-label="59 percent cleared">
+              <span class="font-label text-label-sm uppercase tabular-nums" data-design-text-token="label-sm">59% CLEARED</span>
+              <span class="material-symbols-outlined text-body-md text-primary-container" aria-hidden="true">verified</span>
+            </div>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile text-primary text-balance" data-design-text-token="display-lg-mobile">
+            $1,120.50 net remaining
+          </h1>
+
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Owe <strong class="font-semibold text-on-surface tabular-nums">$1,884.00</strong> · Owed <strong class="font-semibold text-success tabular-nums">$763.50</strong>
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ACTIVE LISTS]</span>
+              <span class="font-headline text-headline-lg-mobile text-primary tabular-nums" data-design-text-token="headline-lg-mobile">04</span>
+            </div>
+            <div class="flex flex-col border-l border-outline-variant pl-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ITEMS TICKED]</span>
+              <span class="font-headline text-headline-lg-mobile text-primary tabular-nums" data-design-text-token="headline-lg-mobile">10/17</span>
+            </div>
+          </div>
+
+          <!-- Overall Payoff Progress Bar -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[OVERALL PAYOFF]</span>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">59% CLEARED</span>
+            </div>
+            <div class="w-full h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden" role="progressbar" aria-valuenow="59" aria-valuemin="0" aria-valuemax="100" aria-label="Overall payoff progress">
+              <div class="h-full bg-primary rounded-full" style="width: 59%;"></div>
+            </div>
+          </div>
+
+          <!-- Debt vs Owed Ratio Bar -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[BALANCE RATIO]</span>
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">71% OWE · 29% OWED</span>
+            </div>
+            <div class="w-full h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden flex">
+              <div class="h-full bg-warning" style="width: 71%;"></div>
+              <div class="h-full bg-primary" style="width: 29%;"></div>
+            </div>
+          </div>
+
+          <!-- Monthly Payoff Momentum Graph -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[PAYOFF TREND]</span>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">+$840 APR</span>
+            </div>
+            <svg viewBox="0 0 280 84" class="w-full h-20 overflow-visible" role="img" aria-label="Monthly payoff momentum from January to April">
+              <line x1="0" y1="64" x2="280" y2="64" class="text-outline-variant" stroke="currentColor" stroke-width="1"></line>
+              <rect x="16" y="42" width="32" height="22" class="text-surface-container" fill="currentColor"></rect>
+              <rect x="82" y="32" width="32" height="32" class="text-secondary-container" fill="currentColor"></rect>
+              <rect x="148" y="22" width="32" height="42" class="text-secondary" fill="currentColor"></rect>
+              <rect x="214" y="8" width="32" height="56" class="text-primary" fill="currentColor"></rect>
+              <polyline points="32,42 98,32 164,22 230,8" fill="none" class="text-primary" stroke="currentColor" stroke-width="2"></polyline>
+              <circle cx="32" cy="42" r="2.5" class="text-primary" fill="currentColor"></circle>
+              <circle cx="98" cy="32" r="2.5" class="text-primary" fill="currentColor"></circle>
+              <circle cx="164" cy="22" r="2.5" class="text-primary" fill="currentColor"></circle>
+              <circle cx="230" cy="8" r="3.5" class="text-primary" fill="currentColor"></circle>
+              <text x="32" y="78" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">JAN</text>
+              <text x="98" y="78" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">FEB</text>
+              <text x="164" y="78" text-anchor="middle" class="font-label text-label-sm text-on-surface-variant" fill="currentColor">MAR</text>
+              <text x="230" y="78" text-anchor="middle" class="font-label text-label-sm text-primary" fill="currentColor">APR</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Horizontal Scrollable Hanging Tabs -->
+        <div class="mt-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div role="tablist" aria-label="Filter debt lists" class="flex items-center overflow-x-auto">
+            <button role="tab" data-filter="all" aria-selected="true" class="m-filter-tab shrink-0 px-gutter-md py-gutter-xs bg-primary text-on-primary border border-outline rounded-sm">
+              <span class="font-label text-label-md uppercase" data-design-text-token="label-md">All (5)</span>
+            </button>
+            <button role="tab" data-filter="owe" aria-selected="false" class="m-filter-tab shrink-0 px-gutter-md py-gutter-xs bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm">
+              <span class="font-label text-label-md uppercase" data-design-text-token="label-md">I Owe</span>
+            </button>
+            <button role="tab" data-filter="owed" aria-selected="false" class="m-filter-tab shrink-0 px-gutter-md py-gutter-xs bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm">
+              <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Owed</span>
+            </button>
+            <button role="tab" data-filter="settled" aria-selected="false" class="m-filter-tab shrink-0 px-gutter-md py-gutter-xs bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm">
+              <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Settled</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lower Band: Stacked Debt List Cards -->
+      <main class="flex-1 bg-surface-band px-gutter-md py-gutter-md">
+        <div id="mobile-ledger-container" class="flex flex-col gap-gutter-md">
+
+          <!-- Card 1: Credit & Loans -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-direction="owe" class="m-debt-card bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-sm rounded-sm">
+            <header class="flex items-start justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="self-start font-label text-label-sm px-gutter-xs py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">I OWE · DUE APR 15</span>
+                <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Credit &amp; Loans</h2>
+              </div>
+              <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$1,840.00</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                <div class="h-full bg-primary" style="width: 60%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">60% · 3/5</span>
+            </div>
+
+            <fieldset class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <legend class="sr-only">Credit &amp; Loans items</legend>
+              <label class="inline-flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-variant cursor-pointer">
+                <span class="inline-flex items-center gap-gutter-sm">
+                  <input type="checkbox" class="m-debt-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary">
+                  <span class="m-item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Chase Sapphire Min</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$420.00</span>
+              </label>
+              <label class="inline-flex items-center justify-between gap-gutter-sm py-gutter-xs cursor-pointer">
+                <span class="inline-flex items-center gap-gutter-sm">
+                  <input type="checkbox" checked class="m-debt-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary">
+                  <span class="m-item-label font-body text-body-md text-on-surface-variant line-through" data-design-text-token="body-md">Student Loan Tranche</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$310.00</span>
+              </label>
+            </fieldset>
+
+            <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[2 ITEMS LEFT]</span>
+              <button type="button" class="m-settle-btn font-label text-label-md text-primary uppercase hover:underline">
+                <span data-design-text-token="label-md">Mark Settled</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 2: Friday Dinner Group -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-direction="owed" class="m-debt-card bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-sm rounded-sm">
+            <header class="flex items-start justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="self-start font-label text-label-sm px-gutter-xs py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">OWED TO ME · APR 12</span>
+                <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Friday Dinner Group</h2>
+              </div>
+              <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$148.50</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                <div class="h-full bg-success" style="width: 75%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">75% · 3/4</span>
+            </div>
+
+            <fieldset class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <legend class="sr-only">Friday Dinner Group items</legend>
+              <label class="inline-flex items-center justify-between gap-gutter-sm py-gutter-xs cursor-pointer">
+                <span class="inline-flex items-center gap-gutter-sm">
+                  <input type="checkbox" class="m-debt-cb w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary">
+                  <span class="m-item-label font-body text-body-md text-on-surface" data-design-text-token="body-md">Liam — Osteria Share</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">$148.50</span>
+              </label>
+            </fieldset>
+
+            <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[1 ITEM LEFT]</span>
+              <button type="button" class="m-settle-btn font-label text-label-md text-primary uppercase hover:underline">
+                <span data-design-text-token="label-md">Mark Settled</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 3: Owed to Me -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-direction="owed" class="m-debt-card bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-sm rounded-sm">
+            <header class="flex items-start justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="self-start font-label text-label-sm px-gutter-xs py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">OWED TO ME · APR 20</span>
+                <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Owed to Me</h2>
+              </div>
+              <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$615.00</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                <div class="h-full bg-success" style="width: 50%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">50% · 2/4</span>
+            </div>
+
+            <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEVON &amp; SAM]</span>
+              <button type="button" class="m-settle-btn font-label text-label-md text-primary uppercase hover:underline">
+                <span data-design-text-token="label-md">Mark Settled</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 4: Shared Subscriptions -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-direction="owe" class="m-debt-card bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-sm rounded-sm">
+            <header class="flex items-start justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="self-start font-label text-label-sm px-gutter-xs py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">I OWE · MONTHLY</span>
+                <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Shared Subscriptions</h2>
+              </div>
+              <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$44.00</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex-1 h-2.5 bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+                <div class="h-full bg-primary" style="width: 50%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-primary uppercase tabular-nums" data-design-text-token="label-sm">50% · 2/4</span>
+            </div>
+
+            <footer class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[FIBER + CLOUD]</span>
+              <button type="button" class="m-settle-btn font-label text-label-md text-primary uppercase hover:underline">
+                <span data-design-text-token="label-md">Mark Settled</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 5: Dental Payment Plan (Settled) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-direction="settled" class="m-debt-card bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm rounded-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start font-label text-label-sm px-gutter-xs py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">SETTLED · MAR 28</span>
+              <h2 class="font-title text-title-md text-on-surface line-through" data-design-text-token="title-md">Dental Payment Plan</h2>
+            </div>
+            <span class="font-headline text-headline-md text-on-surface-variant tabular-nums" data-design-text-token="headline-md">$0.00</span>
+          </article>
+
+        </div>
+      </main>
+
+      <!-- Mobile Footer -->
+      <footer class="bg-surface border-t border-outline px-gutter-md py-gutter-sm text-center">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">TALLYMARK LEDGER · USD</span>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.m-filter-tab');
+      const cards = document.querySelectorAll('.m-debt-card');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.dataset.filter;
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.classList.toggle('bg-primary', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('bg-surface-card', !active);
+            t.classList.toggle('text-on-surface-variant', !active);
+          });
+          cards.forEach((c) => {
+            c.hidden = !(filter === 'all' || c.dataset.direction === filter);
+          });
+        });
+      });
+
+      document.getElementById('mobile-ledger-container').addEventListener('change', (e) => {
+        if (!e.target.classList.contains('m-debt-cb')) return;
+        const label = e.target.closest('label').querySelector('.m-item-label');
+        if (e.target.checked) {
+          label.classList.add('line-through', 'text-on-surface-variant');
+          label.classList.remove('text-on-surface');
+        } else {
+          label.classList.remove('line-through', 'text-on-surface-variant');
+          label.classList.add('text-on-surface');
+        }
+      });
+
+      document.getElementById('mobile-ledger-container').addEventListener('click', (e) => {
+        const btn = e.target.closest('.m-settle-btn');
+        if (!btn) return;
+        const card = btn.closest('.m-debt-card');
+        card.dataset.direction = 'settled';
+        card.classList.add('opacity-80');
+        btn.querySelector('span').textContent = 'Settled ✓';
+        btn.disabled = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

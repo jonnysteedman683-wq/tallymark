@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tallymark — Settings (Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25eef0cc6d106cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003FE0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E6FF',
+        'on-primary-container': '#00184D',
+        'secondary': '#1E4B9E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE0FF',
+        'on-secondary-container': '#001A4D',
+        'surface': '#E2E5E9',
+        'on-surface': '#12151A',
+        'on-surface-variant': '#3D444E',
+        'surface-band': '#D4D8DD',
+        'on-surface-band': '#12151A',
+        'surface-card': '#ECEEF1',
+        'on-surface-card': '#12151A',
+        'surface-container-low': '#E5E8EC',
+        'surface-container': '#CDD2D8',
+        'outline': '#2B509E',
+        'outline-variant': '#B4BBC3',
+        'success': '#003FE0',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFE2FF',
+        'on-success-container': '#00184D',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#2C1900',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .vertical-spine-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Spine Rail -->
+    <aside class="w-16 shrink-0 border-r border-outline bg-surface flex flex-col items-center justify-between py-gutter-lg min-h-screen">
+      <div class="flex flex-col items-center gap-gutter-lg">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open ledger menu" class="inline-flex items-center justify-center w-10 h-10 bg-surface-card text-primary border border-outline rounded-full hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest vertical-spine-text" data-design-text-token="label-sm">
+          TALLYMARK LEDGER — VOL. 04
+        </span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase vertical-spine-text tabular-nums" data-design-text-token="label-sm">
+          [DEC 2026]
+        </span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column with Inset Right Perimeter Rail -->
+    <div class="flex-1 flex flex-col min-w-0 pr-gutter-lg">
+      <div class="flex-1 flex flex-col border-r border-outline min-h-screen">
+
+        <!-- Top Navigation Header -->
+        <header class="bg-surface border-b border-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Tallymark</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEBT TICK LIST]</span>
+            </div>
+            <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md border-l border-outline-variant pl-gutter-lg">
+              <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">All Lists</a>
+              <a href="../balance-desktop/BalanceDesktop.html" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Balance</a>
+              <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html#settled" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Settled</a>
+              <a href="#settings" aria-current="page" class="font-label text-label-lg text-primary uppercase border-b-2 border-primary pb-gutter-xs" data-design-text-token="label-lg">Settings</a>
+            </nav>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <span id="save-status-badge" hidden class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-primary-container text-on-primary-container uppercase" data-design-text-token="label-sm">[PREFERENCES SAVED]</span>
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="save-settings-btn" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary rounded-sm hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Save Changes</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Upper Band: Rule-Bounded Settings Lockup -->
+        <section class="bg-surface px-gutter-xl pt-gutter-xl pb-gutter-lg border-b border-outline">
+          <div class="border-t-2 border-b-2 border-outline py-gutter-lg px-gutter-lg bg-surface-card flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">[LEDGER PREFERENCES — ACCOUNT &amp; RULES]</span>
+              <h1 class="font-display text-display-lg text-primary text-balance" data-design-text-token="display-lg">
+                Ledger Settings
+              </h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Configure currency formatting, due-date reminders, default list sorting, and settled archive rules for your personal ledger.
+              </p>
+            </div>
+
+            <div class="flex items-center gap-gutter-xl">
+              <div class="grid grid-cols-2 gap-gutter-lg border-l border-outline-variant pl-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[CURRENCY]</span>
+                  <span id="summary-currency" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">USD</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[REMINDERS]</span>
+                  <span class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">3 Days</span>
+                </div>
+              </div>
+
+              <!-- Tilted Notched Ticket-Stub Badge -->
+              <div class="relative bg-primary text-on-primary border border-primary px-gutter-md py-gutter-sm -rotate-3 flex items-center gap-gutter-sm shrink-0 select-none" aria-label="Ledger volume 04 synced">
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-r border-primary -ml-4 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col pr-gutter-sm border-r border-dashed border-primary-container">
+                  <span class="font-label text-label-sm uppercase text-primary-container tabular-nums" data-design-text-token="label-sm">VOL. 04</span>
+                  <span class="font-label text-label-lg uppercase tabular-nums" data-design-text-token="label-lg">AUTO-SYNC</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-primary-container" aria-hidden="true">tune</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-l border-primary -mr-4 shrink-0" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lower Band: Settings Form Cards -->
+        <main class="flex-1 bg-surface-band px-gutter-xl py-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+
+            <!-- Left Column: Currency, Formatting & Sorting -->
+            <section class="lg:col-span-6 bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-primary-container text-on-primary-container uppercase" data-design-text-token="label-sm">01</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Currency &amp; Display</h2>
+                </div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[FORMAT]</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Primary Ledger Currency</span>
+                  <select id="setting-currency" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+                    <option value="USD" selected>USD ($) — US Dollar</option>
+                    <option value="EUR">EUR (€) — Euro</option>
+                    <option value="GBP">GBP (£) — British Pound</option>
+                    <option value="CAD">CAD ($) — Canadian Dollar</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Default List Sort Order</span>
+                  <select id="setting-sort" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+                    <option value="due" selected>Due Date (Soonest First)</option>
+                    <option value="balance">Remaining Balance (High to Low)</option>
+                    <option value="progress">Payoff Progress (%)</option>
+                  </select>
+                </label>
+
+                <label class="flex items-center justify-between gap-gutter-md p-gutter-md border border-outline-variant bg-surface cursor-pointer hover:bg-surface-container-low">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-body-md font-semibold text-on-surface" data-design-text-token="body-md">Show +/- sign on net balances</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Explicitly prefix owed amounts with + and outgoing debts with -</span>
+                  </div>
+                  <input type="checkbox" checked class="w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0 shrink-0">
+                </label>
+              </div>
+            </section>
+
+            <!-- Right Column: Reminders & Settlement Rules -->
+            <section class="lg:col-span-6 bg-surface-card border border-outline p-gutter-lg flex flex-col gap-gutter-md rounded-sm">
+              <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-primary-container text-on-primary-container uppercase" data-design-text-token="label-sm">02</span>
+                  <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Reminders &amp; Settlement</h2>
+                </div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[AUTOMATION]</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Due-Date Reminder Lead Time</span>
+                  <select id="setting-reminder" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+                    <option value="3" selected>3 days before due date</option>
+                    <option value="1">1 day before due date</option>
+                    <option value="0">On due date morning</option>
+                  </select>
+                </label>
+
+                <label class="flex items-center justify-between gap-gutter-md p-gutter-md border border-outline-variant bg-surface cursor-pointer hover:bg-surface-container-low">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-body-md font-semibold text-on-surface" data-design-text-token="body-md">Weekly payoff digest</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Send a Sunday 09:00 summary of upcoming bills and pending IOUs</span>
+                  </div>
+                  <input type="checkbox" checked class="w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0 shrink-0">
+                </label>
+
+                <label class="flex items-center justify-between gap-gutter-md p-gutter-md border border-outline-variant bg-surface cursor-pointer hover:bg-surface-container-low">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-body-md font-semibold text-on-surface" data-design-text-token="body-md">Auto-archive settled lists</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Move lists to the Settled tab 7 days after all items are ticked</span>
+                  </div>
+                  <input type="checkbox" checked class="w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0 shrink-0">
+                </label>
+              </div>
+            </section>
+
+            <!-- Full Width Bottom Strip: Ledger Maintenance -->
+            <section class="lg:col-span-12 bg-surface-card border border-outline p-gutter-lg flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg rounded-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[03 — LEDGER MAINTENANCE]</span>
+                <h2 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Archive &amp; Reset Controls</h2>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Manage settled history or reset tick marks across your active lists.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <!-- COMPONENT: button-secondary -->
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="px-gutter-lg py-gutter-sm bg-surface text-primary border border-outline rounded-sm font-label text-label-lg uppercase hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Export Ledger CSV</span>
+                </button>
+
+                <button type="button" class="px-gutter-lg py-gutter-sm bg-surface text-error border border-error rounded-sm font-label text-label-lg uppercase hover:bg-error-container hover:text-on-error-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Clear Settled Archive</span>
+                </button>
+              </div>
+            </section>
+
+          </div>
+        </main>
+
+        <!-- Minimal Footer -->
+        <footer class="bg-surface border-t border-outline px-gutter-xl py-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">TALLYMARK PERSONAL LEDGER — ALL BALANCES IN USD</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[LAST SYNCED TODAY]</span>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const saveBtn = document.getElementById('save-settings-btn');
+      const statusBadge = document.getElementById('save-status-badge');
+      const currencySelect = document.getElementById('setting-currency');
+      const summaryCurrency = document.getElementById('summary-currency');
+
+      currencySelect.addEventListener('change', () => {
+        summaryCurrency.textContent = currencySelect.value;
+      });
+
+      saveBtn.addEventListener('click', () => {
+        statusBadge.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

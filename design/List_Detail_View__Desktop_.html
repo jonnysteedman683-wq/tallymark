@@ -1,0 +1,573 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tallymark — Credit &amp; Loans Detail (Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25eef0cc6d106cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003FE0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E6FF',
+        'on-primary-container': '#00184D',
+        'secondary': '#1E4B9E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE0FF',
+        'on-secondary-container': '#001A4D',
+        'surface': '#E2E5E9',
+        'on-surface': '#12151A',
+        'on-surface-variant': '#3D444E',
+        'surface-band': '#D4D8DD',
+        'on-surface-band': '#12151A',
+        'surface-card': '#ECEEF1',
+        'on-surface-card': '#12151A',
+        'surface-container-low': '#E5E8EC',
+        'surface-container': '#CDD2D8',
+        'outline': '#2B509E',
+        'outline-variant': '#B4BBC3',
+        'success': '#003FE0',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFE2FF',
+        'on-success-container': '#00184D',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#2C1900',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .vertical-spine-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Spine Rail (verbatim from All Lists Overview) -->
+    <aside class="w-16 shrink-0 border-r border-outline bg-surface flex flex-col items-center justify-between py-gutter-lg min-h-screen">
+      <div class="flex flex-col items-center gap-gutter-lg">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open ledger menu" class="inline-flex items-center justify-center w-10 h-10 bg-surface-card text-primary border border-outline rounded-full hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest vertical-spine-text" data-design-text-token="label-sm">
+          TALLYMARK LEDGER — VOL. 04
+        </span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase vertical-spine-text tabular-nums" data-design-text-token="label-sm">
+          [DEC 2026]
+        </span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column with Inset Right Perimeter Rail -->
+    <div class="flex-1 flex flex-col min-w-0 pr-gutter-lg">
+      <div class="flex-1 flex flex-col border-r border-outline min-h-screen">
+
+        <!-- Contextual Detail Header: Back link, List Title, Single Primary Action -->
+        <header class="bg-surface border-b border-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary uppercase hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">All Lists</span>
+            </a>
+            <div class="flex items-center gap-gutter-sm border-l border-outline-variant pl-gutter-lg">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Credit &amp; Loans</span>
+              <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">I OWE</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="open-add-item-btn" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary rounded-sm hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Add Debt Item</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Upper Band: Rule-Bounded List Summary & Progress -->
+        <section class="bg-surface px-gutter-xl pt-gutter-xl pb-gutter-lg border-b border-outline">
+          <div class="border-t-2 border-b-2 border-outline py-gutter-lg px-gutter-lg bg-surface-card flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-lg">
+
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">[LIST #01 — DUE APR 15, 2026]</span>
+              <h1 id="detail-remaining-balance" class="font-display text-display-lg text-primary tabular-nums text-balance" data-design-text-token="display-lg">
+                $1,840.00 remaining
+              </h1>
+              <p id="detail-summary-subtext" class="font-body text-body-md text-on-surface-variant text-pretty tabular-nums" data-design-text-token="body-md">
+                <strong class="font-semibold text-on-surface">$1,360.00</strong> paid of <strong class="font-semibold text-on-surface">$3,200.00</strong> total across 5 scheduled items.
+              </p>
+            </div>
+
+            <div class="flex items-center gap-gutter-xl">
+              <div class="grid grid-cols-2 gap-gutter-lg border-l border-outline-variant pl-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[TICKED]</span>
+                  <span id="detail-ticked-ratio" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">3/5</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[NEXT DUE]</span>
+                  <span class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">Apr 15</span>
+                </div>
+              </div>
+
+              <!-- Tilted Notched Ticket-Stub Badge -->
+              <div class="relative bg-primary text-on-primary border border-primary px-gutter-md py-gutter-sm -rotate-3 flex items-center gap-gutter-sm shrink-0 select-none" aria-label="60 percent cleared">
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-r border-primary -ml-4 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col pr-gutter-sm border-r border-dashed border-primary-container">
+                  <span class="font-label text-label-sm uppercase text-primary-container tabular-nums" data-design-text-token="label-sm">LIST 01</span>
+                  <span id="detail-pct-badge" class="font-label text-label-lg uppercase tabular-nums" data-design-text-token="label-lg">60% CLEARED</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-primary-container" aria-hidden="true">verified</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-l border-primary -mr-4 shrink-0" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Track + Hanging Filter Tabs + Mark All Settled -->
+          <div class="flex flex-col gap-gutter-md mt-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="flex-1 h-2.5 bg-surface-container border border-outline rounded-full overflow-hidden">
+                <div id="detail-progress-bar" class="h-full bg-primary transition-all duration-surface-enter" style="width: 60%;"></div>
+              </div>
+              <span id="detail-progress-label" class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[$1,360.00 / $3,200.00 PAID]</span>
+            </div>
+
+            <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+              <!-- COMPONENT: tabs-horizontal -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+                <div role="tablist" aria-label="Filter list items" class="flex flex-wrap items-center">
+                  <button role="tab" data-item-filter="all" aria-selected="true" tabindex="0" class="item-filter-tab px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-outline rounded-sm transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">All Items (5)</span>
+                  </button>
+                  <button role="tab" data-item-filter="remaining" aria-selected="false" tabindex="-1" class="item-filter-tab px-gutter-lg py-gutter-sm bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Remaining (2)</span>
+                  </button>
+                  <button role="tab" data-item-filter="ticked" aria-selected="false" tabindex="-1" class="item-filter-tab px-gutter-lg py-gutter-sm bg-surface-card text-on-surface-variant border-t border-b border-r border-outline rounded-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Ticked (3)</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" id="mark-all-settled-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-surface-card text-primary border border-outline rounded-sm hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">done_all</span>
+                <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Mark All Settled</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lower Band: Warm Cream Ledger Sheet with Detailed Tick List Rows -->
+        <main class="flex-1 bg-surface-band px-gutter-xl py-gutter-xl">
+          <div class="bg-surface-card border border-outline rounded-sm">
+            <!-- Table Column Header -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-sm border-b border-outline bg-surface-container-low">
+              <div class="col-span-5">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEBT ITEM &amp; NOTE]</span>
+              </div>
+              <div class="col-span-2">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[STATUS]</span>
+              </div>
+              <div class="col-span-2">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DUE / PAID DATE]</span>
+              </div>
+              <div class="col-span-2 text-right">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[AMOUNT]</span>
+              </div>
+              <div class="col-span-1 text-right">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[ACT]</span>
+              </div>
+            </div>
+
+            <!-- Tickable Items Container -->
+            <div id="detail-items-container" class="divide-y divide-outline-variant">
+
+              <!-- Item 1: Unchecked -->
+              <div class="detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md hover:bg-surface-container-low transition-colors duration-state-change" data-amount="420" data-checked="false">
+                <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+                  <input type="checkbox" class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+                  <div class="flex flex-col">
+                    <span class="detail-title font-title text-title-md text-primary" data-design-text-token="title-md">Chase Sapphire Minimum</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Statement closing April 12 · Auto-pay off</span>
+                  </div>
+                </label>
+                <div class="col-span-2">
+                  <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">DUE SOON</span>
+                </div>
+                <div class="col-span-2">
+                  <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">APR 15, 2026</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$420.00</span>
+                </div>
+                <div class="col-span-1 text-right">
+                  <button type="button" class="log-payment-btn font-label text-label-sm text-primary uppercase hover:underline" data-item-name="Chase Sapphire Minimum" data-item-amount="420">
+                    <span data-design-text-token="label-sm">Pay</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Item 2: Unchecked -->
+              <div class="detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md hover:bg-surface-container-low transition-colors duration-state-change" data-amount="1420" data-checked="false">
+                <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+                  <input type="checkbox" class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+                  <div class="flex flex-col">
+                    <span class="detail-title font-title text-title-md text-primary" data-design-text-token="title-md">Auto Refinance Note</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Installment #14 of 36 · Credit Union</span>
+                  </div>
+                </label>
+                <div class="col-span-2">
+                  <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-surface-container text-on-surface uppercase" data-design-text-token="label-sm">SCHEDULED</span>
+                </div>
+                <div class="col-span-2">
+                  <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">APR 22, 2026</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$1,420.00</span>
+                </div>
+                <div class="col-span-1 text-right">
+                  <button type="button" class="log-payment-btn font-label text-label-sm text-primary uppercase hover:underline" data-item-name="Auto Refinance Note" data-item-amount="1420">
+                    <span data-design-text-token="label-sm">Pay</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Item 3: Checked -->
+              <div class="detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md bg-surface-container-low/50" data-amount="310" data-checked="true">
+                <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+                  <input type="checkbox" checked class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+                  <div class="flex flex-col">
+                    <span class="detail-title font-title text-title-md text-on-surface-variant line-through" data-design-text-token="title-md">Student Loan Tranche B</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Confirmed via ACH · Ref #88412</span>
+                  </div>
+                </label>
+                <div class="col-span-2">
+                  <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">TICKED</span>
+                </div>
+                <div class="col-span-2">
+                  <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">APR 02, 2026</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-headline text-headline-md text-on-surface-variant line-through tabular-nums" data-design-text-token="headline-md">$310.00</span>
+                </div>
+                <div class="col-span-1 text-right">
+                  <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">DONE</span>
+                </div>
+              </div>
+
+              <!-- Item 4: Checked -->
+              <div class="detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md bg-surface-container-low/50" data-amount="650" data-checked="true">
+                <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+                  <input type="checkbox" checked class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+                  <div class="flex flex-col">
+                    <span class="detail-title font-title text-title-md text-on-surface-variant line-through" data-design-text-token="title-md">Medical Co-Pay Balance</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Paid from HSA · Receipt archived</span>
+                  </div>
+                </label>
+                <div class="col-span-2">
+                  <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">TICKED</span>
+                </div>
+                <div class="col-span-2">
+                  <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">MAR 24, 2026</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-headline text-headline-md text-on-surface-variant line-through tabular-nums" data-design-text-token="headline-md">$650.00</span>
+                </div>
+                <div class="col-span-1 text-right">
+                  <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">DONE</span>
+                </div>
+              </div>
+
+              <!-- Item 5: Checked -->
+              <div class="detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md bg-surface-container-low/50" data-amount="400" data-checked="true">
+                <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+                  <input type="checkbox" checked class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+                  <div class="flex flex-col">
+                    <span class="detail-title font-title text-title-md text-on-surface-variant line-through" data-design-text-token="title-md">Home Insurance Escrow</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Annual adjustment settled</span>
+                  </div>
+                </label>
+                <div class="col-span-2">
+                  <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">TICKED</span>
+                </div>
+                <div class="col-span-2">
+                  <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-md">MAR 15, 2026</span>
+                </div>
+                <div class="col-span-2 text-right">
+                  <span class="font-headline text-headline-md text-on-surface-variant line-through tabular-nums" data-design-text-token="headline-md">$400.00</span>
+                </div>
+                <div class="col-span-1 text-right">
+                  <span class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">DONE</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </main>
+
+        <!-- Minimal Footer (verbatim from All Lists Overview) -->
+        <footer class="bg-surface border-t border-outline px-gutter-xl py-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">TALLYMARK PERSONAL LEDGER — ALL BALANCES IN USD</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[LAST SYNCED TODAY]</span>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Debt Item Modal -->
+  <div id="add-item-modal" hidden class="fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-lg">
+    <div role="dialog" aria-modal="true" aria-labelledby="add-item-modal-title" class="bg-surface-card border-2 border-outline w-full max-w-md p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <h2 id="add-item-modal-title" class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Add Debt Item</h2>
+        <button type="button" id="close-add-modal-btn" aria-label="Close modal" class="inline-flex items-center justify-center w-8 h-8 text-primary hover:bg-surface-container-low border border-outline-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="add-item-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Item Name</span>
+          <input type="text" id="item-name-input" required placeholder="e.g. April Car Payment" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:ring-primary focus:border-primary">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Amount ($)</span>
+            <input type="number" id="item-amount-input" required min="1" step="0.01" placeholder="250.00" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:ring-primary focus:border-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Due Date</span>
+            <input type="text" id="item-due-input" required placeholder="MAY 01, 2026" class="bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface uppercase focus:ring-primary focus:border-primary">
+          </label>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <button type="button" id="cancel-add-modal-btn" class="px-gutter-lg py-gutter-sm bg-surface-card text-primary border border-outline font-label text-label-lg uppercase">Cancel</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary font-label text-label-lg uppercase">Add to List</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const container = document.getElementById('detail-items-container');
+      const remainingEl = document.getElementById('detail-remaining-balance');
+      const ratioEl = document.getElementById('detail-ticked-ratio');
+      const pctBadge = document.getElementById('detail-pct-badge');
+      const progressBar = document.getElementById('detail-progress-bar');
+      const progressLabel = document.getElementById('detail-progress-label');
+      const filterTabs = document.querySelectorAll('.item-filter-tab');
+      let currentFilter = 'all';
+
+      function recalculate() {
+        const rows = Array.from(container.querySelectorAll('.detail-item-row'));
+        let total = 0;
+        let paid = 0;
+        let tickedCount = 0;
+        rows.forEach((row) => {
+          const amt = parseFloat(row.dataset.amount || '0');
+          const cb = row.querySelector('.detail-cb');
+          total += amt;
+          if (cb && cb.checked) {
+            paid += amt;
+            tickedCount += 1;
+            row.dataset.checked = 'true';
+          } else {
+            row.dataset.checked = 'false';
+          }
+        });
+        const remaining = Math.max(0, total - paid);
+        const pct = rows.length ? Math.round((tickedCount / rows.length) * 100) : 0;
+        remainingEl.textContent = `$${remaining.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} remaining`;
+        ratioEl.textContent = `${tickedCount}/${rows.length}`;
+        pctBadge.textContent = `${pct}% CLEARED`;
+        progressBar.style.width = `${pct}%`;
+        progressLabel.textContent = `[$${paid.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} / $${total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} PAID]`;
+      }
+
+      function applyFilter() {
+        const rows = Array.from(container.querySelectorAll('.detail-item-row'));
+        rows.forEach((row) => {
+          const isChecked = row.dataset.checked === 'true';
+          if (currentFilter === 'all') row.hidden = false;
+          else if (currentFilter === 'remaining') row.hidden = isChecked;
+          else row.hidden = !isChecked;
+        });
+      }
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          currentFilter = tab.dataset.itemFilter;
+          filterTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.setAttribute('tabindex', active ? '0' : '-1');
+            t.classList.toggle('bg-primary', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('bg-surface-card', !active);
+            t.classList.toggle('text-on-surface-variant', !active);
+          });
+          applyFilter();
+        });
+      });
+
+      container.addEventListener('change', (e) => {
+        if (!e.target.classList.contains('detail-cb')) return;
+        const row = e.target.closest('.detail-item-row');
+        const title = row.querySelector('.detail-title');
+        const pill = row.querySelector('.status-pill');
+        if (e.target.checked) {
+          title.classList.add('line-through', 'text-on-surface-variant');
+          title.classList.remove('text-primary');
+          pill.textContent = 'TICKED';
+          pill.className = 'status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase';
+        } else {
+          title.classList.remove('line-through', 'text-on-surface-variant');
+          title.classList.add('text-primary');
+          pill.textContent = 'SCHEDULED';
+          pill.className = 'status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-surface-container text-on-surface uppercase';
+        }
+        recalculate();
+        applyFilter();
+      });
+
+      document.getElementById('mark-all-settled-btn').addEventListener('click', () => {
+        container.querySelectorAll('.detail-cb').forEach((cb) => {
+          if (!cb.checked) {
+            cb.checked = true;
+            cb.dispatchEvent(new Event('change', { bubbles: true }));
+          }
+        });
+      });
+
+      const modal = document.getElementById('add-item-modal');
+      const openBtn = document.getElementById('open-add-item-btn');
+      const closeBtn = document.getElementById('close-add-modal-btn');
+      const cancelBtn = document.getElementById('cancel-add-modal-btn');
+      const form = document.getElementById('add-item-form');
+
+      function closeModal() { modal.hidden = true; }
+      openBtn.addEventListener('click', () => { modal.hidden = false; });
+      closeBtn.addEventListener('click', closeModal);
+      cancelBtn.addEventListener('click', closeModal);
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('item-name-input').value.trim();
+        const amt = parseFloat(document.getElementById('item-amount-input').value || '0').toFixed(2);
+        const due = document.getElementById('item-due-input').value.trim().toUpperCase() || 'MAY 01, 2026';
+        if (!name) return;
+        const div = document.createElement('div');
+        div.className = 'detail-item-row grid grid-cols-12 items-center gap-gutter-md px-gutter-lg py-gutter-md hover:bg-surface-container-low transition-colors duration-state-change';
+        div.dataset.amount = amt;
+        div.dataset.checked = 'false';
+        div.innerHTML = `
+          <label class="col-span-5 flex items-start gap-gutter-md cursor-pointer">
+            <input type="checkbox" class="detail-cb mt-1 w-4 h-4 text-primary bg-surface-card border-outline rounded-sm focus:ring-primary focus:ring-offset-0">
+            <div class="flex flex-col">
+              <span class="detail-title font-title text-title-md text-primary">${name}</span>
+              <span class="font-body text-body-md text-on-surface-variant">Added to ledger</span>
+            </div>
+          </label>
+          <div class="col-span-2">
+            <span class="status-pill font-label text-label-sm px-gutter-sm py-gutter-xs bg-surface-container text-on-surface uppercase">SCHEDULED</span>
+          </div>
+          <div class="col-span-2">
+            <span class="font-label text-label-md text-on-surface-variant uppercase tabular-nums">${due}</span>
+          </div>
+          <div class="col-span-2 text-right">
+            <span class="font-headline text-headline-md text-primary tabular-nums">$${amt}</span>
+          </div>
+          <div class="col-span-1 text-right">
+            <button type="button" class="log-payment-btn font-label text-label-sm text-primary uppercase hover:underline"><span>Pay</span></button>
+          </div>
+        `;
+        container.prepend(div);
+        recalculate();
+        applyFilter();
+        form.reset();
+        closeModal();
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tallymark — Balance (Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25eef0cc6d106cc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003FE0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6E6FF',
+        'on-primary-container': '#00184D',
+        'secondary': '#1E4B9E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE0FF',
+        'on-secondary-container': '#001A4D',
+        'surface': '#E2E5E9',
+        'on-surface': '#12151A',
+        'on-surface-variant': '#3D444E',
+        'surface-band': '#D4D8DD',
+        'on-surface-band': '#12151A',
+        'surface-card': '#ECEEF1',
+        'on-surface-card': '#12151A',
+        'surface-container-low': '#E5E8EC',
+        'surface-container': '#CDD2D8',
+        'outline': '#2B509E',
+        'outline-variant': '#B4BBC3',
+        'success': '#003FE0',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFE2FF',
+        'on-success-container': '#00184D',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#2C1900',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .vertical-spine-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Spine Rail -->
+    <aside class="w-16 shrink-0 border-r border-outline bg-surface flex flex-col items-center justify-between py-gutter-lg min-h-screen">
+      <div class="flex flex-col items-center gap-gutter-lg">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open ledger menu" class="inline-flex items-center justify-center w-10 h-10 bg-surface-card text-primary border border-outline rounded-full hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest vertical-spine-text" data-design-text-token="label-sm">
+          TALLYMARK LEDGER — VOL. 04
+        </span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase vertical-spine-text tabular-nums" data-design-text-token="label-sm">
+          [DEC 2026]
+        </span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column with Inset Right Perimeter Rail -->
+    <div class="flex-1 flex flex-col min-w-0 pr-gutter-lg">
+      <div class="flex-1 flex flex-col border-r border-outline min-h-screen">
+
+        <!-- Top Navigation Header -->
+        <header class="bg-surface border-b border-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Tallymark</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[DEBT TICK LIST]</span>
+            </div>
+            <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md border-l border-outline-variant pl-gutter-lg">
+              <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">All Lists</a>
+              <a href="#balance" aria-current="page" class="font-label text-label-lg text-primary uppercase border-b-2 border-primary pb-gutter-xs" data-design-text-token="label-lg">Balance</a>
+              <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html#settled" class="font-label text-label-lg text-on-surface-variant uppercase hover:text-primary pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Settled</a>
+            </nav>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-primary text-on-primary border border-primary rounded-sm hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">New Debt List</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Upper Band: Net Balance Summary Lockup & Owe vs Owed Ratio -->
+        <section class="bg-surface px-gutter-xl pt-gutter-xl pb-gutter-lg border-b border-outline">
+          <div class="border-t-2 border-b-2 border-outline py-gutter-lg px-gutter-lg bg-surface-card flex flex-col gap-gutter-lg">
+
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs max-w-xl">
+                <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">[NET LEDGER BALANCE — ALL ACTIVE LISTS]</span>
+                <h1 id="net-balance-figure" class="font-display text-display-lg text-primary tabular-nums text-balance" data-design-text-token="display-lg">
+                  -$1,120.50 net position
+                </h1>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty tabular-nums" data-design-text-token="body-md">
+                  Total outgoing obligations of <strong class="font-semibold text-on-surface">$1,884.00</strong> offset by <strong class="font-semibold text-success">$763.50</strong> owed back to you.
+                </p>
+              </div>
+
+              <div class="flex items-center gap-gutter-xl">
+                <div class="grid grid-cols-2 gap-gutter-lg border-l border-outline-variant pl-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[LIFETIME CLEARED]</span>
+                    <span class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">$2,320.00</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[NEXT SETTLEMENT]</span>
+                    <span class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">Apr 12</span>
+                  </div>
+                </div>
+
+                <!-- Tilted Notched Ticket-Stub Badge -->
+                <div class="relative bg-primary text-on-primary border border-primary px-gutter-md py-gutter-sm -rotate-3 flex items-center gap-gutter-sm shrink-0 select-none" aria-label="59 percent cleared">
+                  <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-r border-primary -ml-4 shrink-0" aria-hidden="true"></span>
+                  <div class="flex flex-col pr-gutter-sm border-r border-dashed border-primary-container">
+                    <span class="font-label text-label-sm uppercase text-primary-container tabular-nums" data-design-text-token="label-sm">NET LEDGER</span>
+                    <span class="font-label text-label-lg uppercase tabular-nums" data-design-text-token="label-lg">59% CLEARED</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md text-primary-container" aria-hidden="true">account_balance</span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-surface-card border-l border-primary -mr-4 shrink-0" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proportional Owe vs. Owed Ledger Bar -->
+            <div class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-outline-variant">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface uppercase tabular-nums" data-design-text-token="label-sm">[I OWE: $1,884.00 · 71%]</span>
+                <span class="font-label text-label-sm text-success uppercase tabular-nums" data-design-text-token="label-sm">[OWED TO ME: $763.50 · 29%]</span>
+              </div>
+              <div class="w-full h-3 bg-surface-container border border-outline rounded-full overflow-hidden flex">
+                <div class="h-full bg-primary" style="width: 71%;"></div>
+                <div class="h-full bg-success" style="width: 29%;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lower Band: Two-Column Balance Breakdown + Monthly Payoff Momentum -->
+        <main class="flex-1 bg-surface-band px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+          <!-- Two-Column Breakdown: I Owe vs Owed to Me -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Left Column: I Owe Breakdown -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline p-gutter-lg flex flex-col justify-between gap-gutter-md rounded-sm h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-outline pb-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-warning-container text-on-warning-container uppercase" data-design-text-token="label-sm">OUTGOING</span>
+                    <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">I Owe</h2>
+                  </div>
+                  <span class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">$1,884.00</span>
+                </header>
+
+                <div class="divide-y divide-outline-variant">
+                  <!-- Row 1 -->
+                  <div class="py-gutter-md flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <a href="../list-detail-desktop/ListDetailDesktop.html" class="font-title text-title-md text-primary hover:underline" data-design-text-token="title-md">Credit &amp; Loans</a>
+                      <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$1,840.00</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">2 items left · Chase Sapphire Min due Apr 15</span>
+                      <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">97.7%</span>
+                    </div>
+                    <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-primary" style="width: 98%;"></div>
+                    </div>
+                  </div>
+
+                  <!-- Row 2 -->
+                  <div class="py-gutter-md flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-title text-title-md text-primary" data-design-text-token="title-md">Shared Subscriptions</span>
+                      <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$44.00</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">2 items left · Fiber Internet &amp; Cloud Storage</span>
+                      <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">2.3%</span>
+                    </div>
+                    <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-primary" style="width: 6%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[4 UNPAID ITEMS TOTAL]</span>
+                <a href="../list-detail-desktop/ListDetailDesktop.html" class="font-label text-label-lg text-primary uppercase hover:underline" data-design-text-token="label-lg">Inspect Credit &amp; Loans →</a>
+              </footer>
+            </article>
+
+            <!-- Right Column: Owed to Me Breakdown -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline p-gutter-lg flex flex-col justify-between gap-gutter-md rounded-sm h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-outline pb-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-label text-label-sm px-gutter-sm py-gutter-xs bg-success-container text-on-success-container uppercase" data-design-text-token="label-sm">INCOMING</span>
+                    <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Owed to Me</h2>
+                  </div>
+                  <span id="owed-total-figure" class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">+$763.50</span>
+                </header>
+
+                <div id="owed-breakdown-list" class="divide-y divide-outline-variant">
+                  <!-- Person 1 -->
+                  <div class="owed-person-row py-gutter-md flex items-center justify-between gap-gutter-md" data-amount="340">
+                    <div class="flex flex-col">
+                      <span class="owed-name font-title text-title-md text-primary" data-design-text-token="title-md">Devon — Tahoe Cabin</span>
+                      <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Owed to Me · Due Apr 20</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$340.00</span>
+                      <button type="button" class="mark-received-btn px-gutter-sm py-gutter-xs bg-surface border border-outline font-label text-label-sm text-primary uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-sm">Received</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Person 2 -->
+                  <div class="owed-person-row py-gutter-md flex items-center justify-between gap-gutter-md" data-amount="275">
+                    <div class="flex flex-col">
+                      <span class="owed-name font-title text-title-md text-primary" data-design-text-token="title-md">Sam — Studio Gear</span>
+                      <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Owed to Me · Due Apr 20</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$275.00</span>
+                      <button type="button" class="mark-received-btn px-gutter-sm py-gutter-xs bg-surface border border-outline font-label text-label-sm text-primary uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-sm">Received</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Person 3 -->
+                  <div class="owed-person-row py-gutter-md flex items-center justify-between gap-gutter-md" data-amount="148.50">
+                    <div class="flex flex-col">
+                      <span class="owed-name font-title text-title-md text-primary" data-design-text-token="title-md">Liam — Osteria Share</span>
+                      <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Friday Dinner Group · Due Apr 12</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+$148.50</span>
+                      <button type="button" class="mark-received-btn px-gutter-sm py-gutter-xs bg-surface border border-outline font-label text-label-sm text-primary uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-sm">Received</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[3 PENDING REIMBURSEMENTS]</span>
+                <a href="../all-lists-overview-desktop/AllListsOverviewDesktop.html" class="font-label text-label-lg text-primary uppercase hover:underline" data-design-text-token="label-lg">View All Lists →</a>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Monthly Payoff Momentum Strip -->
+          <section class="bg-surface-card border border-outline p-gutter-lg rounded-sm flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Monthly Payoff Momentum</h2>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[Q1–Q2 2026 SETTLED TOTALS]</span>
+            </header>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+              <div class="border border-outline-variant bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[JAN 2026]</span>
+                <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$410.00</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">3 items ticked</span>
+              </div>
+              <div class="border border-outline-variant bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[FEB 2026]</span>
+                <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$620.00</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">4 items ticked</span>
+              </div>
+              <div class="border border-outline-variant bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">[MAR 2026]</span>
+                <span class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">$960.00</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Dental Plan cleared</span>
+              </div>
+              <div class="border border-outline bg-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">[APR 2026 · MTD]</span>
+                <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">$330.00</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">2 items ticked so far</span>
+              </div>
+            </div>
+          </section>
+
+        </main>
+
+        <!-- Minimal Footer -->
+        <footer class="bg-surface border-t border-outline px-gutter-xl py-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">TALLYMARK PERSONAL LEDGER — ALL BALANCES IN USD</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">[LAST SYNCED TODAY]</span>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const owedList = document.getElementById('owed-breakdown-list');
+      const owedTotalEl = document.getElementById('owed-total-figure');
+      const netBalanceEl = document.getElementById('net-balance-figure');
+      let owedTotal = 763.50;
+      const oweTotal = 1884.00;
+
+      owedList.addEventListener('click', (e) => {
+        const btn = e.target.closest('.mark-received-btn');
+        if (!btn || btn.disabled) return;
+        const row = btn.closest('.owed-person-row');
+        const amt = parseFloat(row.dataset.amount || '0');
+        owedTotal = Math.max(0, owedTotal - amt);
+        const net = owedTotal - oweTotal;
+        owedTotalEl.textContent = `+$${owedTotal.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        const absNet = Math.abs(net).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        netBalanceEl.textContent = `${net < 0 ? '-' : '+'}$${absNet} net position`;
+
+        row.querySelector('.owed-name').classList.add('line-through', 'text-on-surface-variant');
+        btn.querySelector('span').textContent = 'Cleared ✓';
+        btn.disabled = true;
+        btn.classList.add('bg-success-container', 'text-on-success-container', 'border-success');
+      });
+    })();
+  </script>
+
+
+</body></html>
